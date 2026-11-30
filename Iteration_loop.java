@@ -19,8 +19,32 @@ public class Iteration_loop {
     for(int c=1; c<=10; c++){
         System.out.println("Table of 2->"+tabel*c);
     }
-
+//Break & Continue ---->
+System.out.println("Break & Continue --->");
+System.out.println("Break->");
+int[] num={3,43,5,-3,0,7,8,9};
+for(int n:num){
+        if(n<0){
+            continue;//skip the here digit
+        }
+            if(n==0){
+                break;//all digit are terminated after this digit
+            }
+            System.out.println(n);
+}
+   
+    
+    
     }
+    
+        }
+    
+
+
+
+
+
+
 
     
-}
+
