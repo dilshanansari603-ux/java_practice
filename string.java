@@ -1,4 +1,21 @@
 public class string {
+    String name;
+    int age;
+    String course;
+    public   void initialization(String name,int age,String course){
+        this.name=name;//jncu.name=name;
+       this.age=age;
+        this.course=course;
+
+    }
+    public   void print(){
+      
+    System.out.println("name:"+ name+" age:"+age+" course:"+course);
+    }
+    }
+ class Student {
+   
+   
     public static void main(String[] args) {
         //Concatination
         String name="Dilshan";
@@ -37,6 +54,19 @@ u.insert(7," study");//insert
 u.replace(21,27," B.B.A");//replace
 //u.reverse();//reverse
 System.out.println(u);
+System.out.println("-------------------------------------------------------------------");
+System.out.println("student info with class/oops concept--->");
+// student info with class
+//classname variable name =new classname();
+string jncu=new string();
+
+jncu.initialization(" Dilshan ", 22,  " B.C.A(A.I) ");
+jncu.print();
+
+string std =new string();
+std.initialization("Re***a ", 22, "12th");
+std.print();
+
 
 
 
