@@ -1,4 +1,4 @@
-public class chaning {
+public class methodchaning {
     static String name="Dilshan";// Dynamic variable scope
 
     static void fun(){
