@@ -21,9 +21,10 @@ public class array {
         // arr2[5]=60;
         // arr2[6]=70;
         //now give value with input from user 
-        Scanner input = new Scanner(System.in);
-        System.out.println("Enter size of array:");
+         System.out.println("Enter size of array:");
+        Scanner input= new Scanner(System.in);
         int size_arr=input.nextInt();
+        input.close();
         int arr2[]=new int[size_arr];
        
          

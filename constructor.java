@@ -1,27 +1,37 @@
 public class constructor {
-     String car_name;
-        int model;
-        int car_no;
-        Student(){
-            System.out.println();
-        }
-    public   void car_body(String car_name,int model,int car_no){
-        this.car_name=car_name;
-        this.model=model;
-        this.car_no=car_no;
-}
 
-    public void print(){
-    System.out.println("Car name:"+car_name+" Car model:"+model+" Car No.:"+car_no);
-}
-}
-class car{
-       
     public static void main(String[] args) {
-        oops  std1=new oops();
-        std1.car_body("BMW",220,1000);
-        std1.print();
+    student std1=new student();
+    std1.info("Dilshan Ansari", 101, "B.C.A(A.I)", "JNCU");
+    std1.attedence();
+    std1.print();
 
+
+        
     }
+}
+class student {
+    String name;
+    int rollNum;
+    String course;
+    String college;
+
+
     
+
+void attedence(){//behaviour
+    System.out.println(name+"Attend class today!");
+}
+ void info(String name,int rollNum,String course,String college){
+    this.name=name;
+    this.rollNum=rollNum;
+    this.course=course;
+    this.college=college;
+
+
+
+}
+void print(){
+    System.out.println("Student name: "+name+" | Roll_No.: "+rollNum+" | Course: "+course+" | College/University: "+college);
+}
 }
