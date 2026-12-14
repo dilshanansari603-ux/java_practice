@@ -42,7 +42,7 @@ public class method {
         //Non-static --> object create krna padega
         //how to create object 
         System.out.println("how to create object for call non static method --->");
-        //  Scanner withstatic = new Scanner();
+        //  Scanner with static = new Scanner();
         method obj=new method();
        obj.withoutStatc();
     }
