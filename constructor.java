@@ -4,6 +4,7 @@ public class constructor {
     System.out.println("Let's learn Constructor: --->");
     student std1=new student("Dilshan Ansari ",101,"B.C.A");
     
+    
     // std1.info("Dilshan Ansari ", 101, "B.C.A(A.I)", "JNCU");
     
    
@@ -24,13 +25,17 @@ public class constructor {
     System.out.println("-----------------------------------------------------------------------------------------------------");
     System.out.println("Parameterized constructor: ---> ");
     System.out.println("  Constructor chaning --->");
-    student std2=new student("Surya ",103,"B.C.A","JNCU");
+    student std2=new student("Surya ",103,"B.C.A");
     // std2.info("Sanjeev ", 102, null, null);
     std2.attedence();
     std2.print();
     student std3 =new student("Ashish ",45);
     std3.attedence();
     std3.print();
+    System.out.println("-----------------------------------------------------------------------------------------------------");
+    student std4=new student("Rohit ",104,"B.A","T.D. Inter College");
+    std4.attedence();
+    std4.print();
 
 
     //      all datatype default value
@@ -46,7 +51,7 @@ class student {
     String name; // instance variable  ---> have default value
     int rollNum;
     String course;
-    String college;
+     String college;
     // coustructor overloading
   student(){
  
@@ -66,6 +71,7 @@ class student {
         this.rollNum=rollNum;
         this.course=course;
         this.college=college;
+        
     }
   
     
