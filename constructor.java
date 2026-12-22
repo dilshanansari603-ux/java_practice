@@ -67,7 +67,7 @@ class student {
 
   }
    student( String name,int rollNum,String course,String college){ //constructor creation ---> give value when default value not defined 
-        this.name=name;
+        this.name=name; // This keyword ---> Hold refrence of current object
         this.rollNum=rollNum;
         this.course=course;
         this.college=college;

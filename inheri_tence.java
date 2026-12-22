@@ -1,3 +1,4 @@
+//Super keywore ---> Hold refrence of parent object
 public class inheri_tence {
     public static void main(String[] args) {
     System.out.println("Inheritence ---> Inheritence is the acces child class to parents class");
@@ -7,7 +8,7 @@ public class inheri_tence {
     System.out.println("    --> Simple Inheritence");
     System.out.println("    --> Multi-level Inheritence");
     System.out.println("    --> Hierarchical Inheritence");
-    System.out.println("    --> Multiple Inheritence(not support java)");
+    System.out.println("    --> Multiple Inheritence(not support java) ---> multiple inheritence(diamond problem) solve problem using by interface ");
 
       car BMW=new car();
        BMW.start();
@@ -20,12 +21,13 @@ public class inheri_tence {
     hero.start();
     hero.change_gear();
     
+    
     }
 }
     /**
      * vehicle
      */
-    class vehicle {
+    class vehicle { //generic class
      public void start(){
             System.out.println("Congrats! Drive safely");
         }
@@ -49,6 +51,7 @@ car
     }
     class bike extends vehicle {
         void change_gear(){
+            
             System.out.println("Now! You can boost your speed with hero bike ");
         }
     }
@@ -69,6 +72,7 @@ BMW-car
 
  class BMW_CAR extends car { // multi-level inheritence
     void logo(){
+        
         System.out.println("This is BMW Car logo!");
     }
 
