@@ -44,12 +44,12 @@ vehichle
 |
 car
  */
- class car extends vehicle {
+ class car extends vehicle { // hierarichey inheritence
         void change_gear(){
             System.out.println("Now! You can boost your speed");
         }
     }
-    class bike extends vehicle {
+    class bike extends vehicle { // hierarichey inheritence
         void change_gear(){
             
             System.out.println("Now! You can boost your speed with hero bike ");

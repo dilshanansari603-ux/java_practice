@@ -1,5 +1,6 @@
 public class Static_keyword {
     public static void main(String[] args){
+        //static keyword use for access without class object       ..
         // Static method 
         System.out.println("Let's learn rule of static method --->");
         System.out.println("       1 -> one satic method can call only other static method ");

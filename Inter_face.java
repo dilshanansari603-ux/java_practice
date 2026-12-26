@@ -13,6 +13,13 @@ public class Inter_face {
         c1.eccelerate();
         c1.Break();
         c1.stop();
+        System.out.println("--------------------------------------------------------------------");
+        Icar c2=new eCar();
+        c2.start();
+        c2.change_gear();
+        c2.eccelerate();
+        c2.Break();
+        c2.stop();
     }
     
 }
